@@ -6,6 +6,8 @@
 
 A lightweight Lovelace card for Home Assistant that lets you switch the **UI language across all ~70 Home Assistant supported languages** live from any dashboard — without navigating into your user profile.
 
+![Quick Language Switcher Preview](assets/preview.png)
+
 ## Why Use This Card?
 
 - **Instant Live Switching**: Calls `frontend/set_user_data` (`key: "language"`) while preserving your existing number, time, and first-weekday settings.
