@@ -11,6 +11,7 @@ A lightweight Lovelace card for Home Assistant that lets you switch the **UI lan
 ## Why Use This Card?
 
 - **Instant Live Switching**: Calls `frontend/set_user_data` (`key: "language"`) while preserving your existing number, time, and first-weekday settings.
+- **Global Floating Button**: Automatically adds a sleek floating `🌐` pill in the bottom-right corner across all Home Assistant views (disable anytime via `window.QUICK_LANGUAGE_FLOATING = false`).
 - **Configurable Quick Toggles**: Pin your most-used languages (e.g. `DE`, `EN`, `ID`) as one-click buttons.
 - **Full Language Search**: Dynamically reads `hass.translationMetadata.translations` so every Home Assistant language is searchable and selectable.
 - **Visual Card Editor**: Configure title, quick-toggle codes, search visibility, and compact mode directly in the Lovelace UI.
